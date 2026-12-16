@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "6oOu-Mw5wsU",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "A semana explicada: por que o Palmeiras caiu e o que vem a seguir",
+   "data": "2026-12-16",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "t_k8xWOloBU",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Só 6 vitórias em 39: a cobrança de Mauro ao Palmeiras",
    "data": "2026-11-21",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "zI4te_YnEfc",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Endrick: € 70 milhões? Goleada questionada e despedida de Lukaku",
-   "data": "2026-11-19",
    "canal": "",
    "fonte": "auto"
   }
