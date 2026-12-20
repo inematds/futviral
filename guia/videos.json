@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "hVzsoi3IV2w",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "R$ 198 mi por Flaco e o futuro de Endrick | A semana explicada",
+   "data": "2026-12-20",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "Co4dpMtJWlE",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "9:16",
    "idioma": "pt",
    "titulo": "Grêmio x Mirassol: por que 44 pontos podem mudar a última rodada?",
-   "data": "2026-12-03",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "64Fra3E_LDM",
-   "tipo": "exemplo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "7 de 9 títulos: o Brasileirão e a semana explicada",
    "data": "2026-12-03",
    "canal": "",
    "fonte": "auto"
