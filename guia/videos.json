@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "2F_WMpr_dEY",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "United avaliado em US$ 10 bi? Grupo saudita estuda oferta",
+   "data": "2026-12-22",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "hVzsoi3IV2w",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "A semana explicada: R$ 163 mi por Viveros e o risco do Grêmio",
    "data": "2026-12-15",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "qWcyEMmZip8",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Flamengo e Palmeiras levaram 7 dos últimos 9 Brasileirões",
-   "data": "2026-12-03",
    "canal": "",
    "fonte": "auto"
   }
