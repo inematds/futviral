@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "KJOYDA9eJHk",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Botafogo caiu com folha de R$ 25 milhões por mês, diz Nicola",
+   "data": "2026-12-23",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "2F_WMpr_dEY",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "9:16",
    "idioma": "pt",
    "titulo": "Abel chega a 3 Libertadores e o Botafogo entra no aperto",
-   "data": "2026-12-15",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "4e-o8tu0rWY",
-   "tipo": "exemplo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "A semana explicada: R$ 163 mi por Viveros e o risco do Grêmio",
    "data": "2026-12-15",
    "canal": "",
    "fonte": "auto"
