@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "VpGTXyOb-EM",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "R$ 500 milhões para pagar as dívidas do São Paulo?",
+   "data": "2026-12-24",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "KJOYDA9eJHk",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "A semana explicada: por que o Palmeiras caiu e o que vem a seguir",
    "data": "2026-12-16",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "t_k8xWOloBU",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Abel chega a 3 Libertadores e o Botafogo entra no aperto",
-   "data": "2026-12-15",
    "canal": "",
    "fonte": "auto"
   }
