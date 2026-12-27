@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "UxB8xvjmDdI",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Mamelodi x Paris na final: 8ª vez sem campeão sul-americano",
+   "data": "2026-12-27",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "G5ZSspy5Chc",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Jorginho pode pegar 4 anos? O que o Tode contou",
    "data": "2026-12-18",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "XCdfKcWybbE",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Viveros por até R$ 163 milhões? O que falta para fechar",
-   "data": "2026-12-17",
    "canal": "",
    "fonte": "auto"
   }
