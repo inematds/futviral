@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "G5ZSspy5Chc",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Yuri Alberto abriu mão de R$ 164 milhões? A semana explicada",
+   "data": "2026-12-27",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "z__xJrGcNgE",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Viveros por até R$ 163 milhões? O que falta para fechar",
    "data": "2026-12-17",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "g7kDLj3rpgU",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Grêmio e Mirassol: 1 gol pode levar a decisão aos cartões",
-   "data": "2026-12-16",
    "canal": "",
    "fonte": "auto"
   }
