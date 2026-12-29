@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "4Gb4KOVEqwA",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Por que o Barça recusou € 250 milhões por Lamine Yamal?",
+   "data": "2026-12-29",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "KyniaB5ndCU",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Viveros pode render R$ 163 milhões? O radar da semana",
    "data": "2026-12-20",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "Co4dpMtJWlE",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Inter na Série B: a TV pode cair de R$ 150 mi para R$ 25 mi",
-   "data": "2026-12-19",
    "canal": "",
    "fonte": "auto"
   }
